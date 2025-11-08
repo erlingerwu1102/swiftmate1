@@ -1,0 +1,32 @@
+﻿# SwiftMate 开发环境配置文档
+
+## 已验证环境版本
+- Node.js: v22.21.0
+- npm: （运行 npm --version 查看）
+- Python: 3.12.2
+
+## 前端开发环境
+
+### 安装和启动
+```bash
+cd frontend
+npm install
+npm run dev
+# 打开新的 PowerShell 窗口，进入项目根目录
+cd C:\Users\16368\Desktop\SwiftMate\SwiftMateProject
+
+# 创建后端基础结构
+mkdir backend
+cd backend
+
+# 创建 Python 虚拟环境
+python -m venv venv
+
+# 激活虚拟环境
+.\venv\Scripts\activate
+
+# 创建 requirements.txt
+@'
+flask==2.3.3
+flask-cors==4.0.0
+python-dotenv==1.0.0
